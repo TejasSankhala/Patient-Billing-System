@@ -81,4 +81,4 @@ This is an educational project created for learning and practicing C programming
 
 ## Output
 
-![Program Output](output(2).png
+![Program Output](output(2).png)
