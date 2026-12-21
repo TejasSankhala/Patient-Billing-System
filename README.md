@@ -79,6 +79,6 @@ BCA Student | Computer Science Enthusiast
 
 This is an educational project created for learning and practicing C programming.
 
-## Output
+## Output Screenshot
 
 ![Program Output](output.png)
