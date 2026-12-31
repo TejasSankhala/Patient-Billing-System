@@ -131,7 +131,7 @@ int main()
             printf("THIS ISN'T AN EMERGENCY\n");
             printf("____________________________\n");
 
-            printf("TREATMENT TYPE MAERIA\n");
+            printf("TREATMENT TYPE MALARIA\n");
             printf("AGE = %d\n", age);
             rate = 3000;
             printf("BILL = %d\n", rate);
