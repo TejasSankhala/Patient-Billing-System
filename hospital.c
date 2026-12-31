@@ -6,7 +6,7 @@ int main()
 {
 
     int diabetes, asthma, malaria, dengue;
-    int choice;
+    int choice,emergency_charge;
     int age, bill, final_bill, rate;
     int emergency = 1;
 
@@ -51,9 +51,9 @@ int main()
             printf("AGE = %d\n", age);
             rate = 1000;
             printf("BILL = %d\n", rate);
-            emergency = 2000;
-            printf("EMERGENCY CHARGE = %d\n", emergency);
-            bill = rate + emergency;
+            emergency_charge = 2000;
+            printf("EMERGENCY CHARGE = %d\n", emergency_charge);
+            bill = rate + emergency_charge;
             printf("FINAL BILL = %d\n", bill);
         }
 
@@ -86,9 +86,9 @@ int main()
             printf("AGE = %d\n", age);
             rate = 2000;
             printf("BILL = %d\n", rate);
-            emergency = 2000;
-            printf("EMERGENCY CHARGE = %d\n", emergency);
-            bill = rate + emergency;
+            emergency_charge = 2000;
+            printf("EMERGENCY CHARGE = %d\n", emergency_charge);
+            bill = rate + emergency_charge;
             printf("FINAL BILL = %d\n", bill);
         }
         else if (emergency == 1)
@@ -121,9 +121,9 @@ int main()
             printf("AGE = %d\n", age);
             rate = 3000;
             printf("BILL = %d\n", rate);
-            emergency = 2000;
-            printf("EMERGENCY CHARGE = %d\n", emergency);
-            bill = rate + emergency;
+            emergency_charge = 2000;
+            printf("EMERGENCY CHARGE = %d\n", emergency_charge);
+            bill = rate + emergency_charge;
             printf("FINAL BILL = %d\n", bill);
         }
         else if (emergency == 1)
@@ -155,9 +155,9 @@ int main()
             printf("AGE = %d\n", age);
             rate = 8000;
             printf("BILL= %d\n", rate);
-            emergency = 3000;
-            printf("EMERGENCY CHARGE = %d\n", emergency);
-            bill = rate + emergency;
+            emergency_charge = 3000;
+            printf("EMERGENCY CHARGE = %d\n", emergency_charge);
+            bill = rate + emergency_charge;
             printf("FINAL BILL = %d\n", bill);
         }
 
